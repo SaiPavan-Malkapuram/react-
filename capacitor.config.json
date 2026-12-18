@@ -1,0 +1,6 @@
+{
+  "appId": "com.sportsvision.analytics",
+  "appName": "SportsVision",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
